@@ -27,3 +27,28 @@
 -   Make sure to add yourself to the Docker group using `usermod -a -G docker $USER`
 -   (Special Use Case) In the event that you should need to override/manually add the initrd and kernel, remember to keep track of the file names of initrd and vmlinuz in build/images/debian-boot/. Then, copy them to the Anura root directory and rename them to initrd.img and bzimage respectively.(See the extended instructions [here](./documentation/Kernel_Override.md).)
 
+### Running Anura
+
+You can run anura with the command
+
+```sh
+make server
+```
+
+Or, run authenticated with
+
+```sh
+cd server
+npm start -- --auth
+```
+
+### After Installation
+
+**NOTE**: The login for rootfs images is `root:root`.
+
+**NOTE**: Anura uses recent web technologies, and is unstable in Gecko. Chromium is **strongly recommended** as it has seen the best results.
+
+-   If you started the server, Anura should be running at `localhost:8000`.
+-   Select the Debian rootfs. If you built it from this repository, its location is `./build/images/debian-rootfs.bin`.
+-   Set up rootfs by entering `await loadfile(document.all.input.files[0])` in your console.
+
