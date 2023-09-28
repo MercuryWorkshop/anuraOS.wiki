@@ -1,7 +1,6 @@
 ## Installing Anura
 
-> [!IMPORTANT]  
-> Anura will not build on Windows. Please use a Linux VM or WSL.
+Installing Anura is relatively easy. Please note Anura will not build on Windows. Please use a Linux VM or WSL.
 
 ### Easy Install (When in a codespace)
 
