@@ -1,7 +1,4 @@
 # Anura Wiki
+**If you're a developer seeking access to the Anura documentation, you can find it by visiting [this link.](./documentation/README.md)**
 
-Need any help with Anura?
-Too bad.
-We do have some pages to help you though!
-
-Wiki Pages
+Welcome to the Anura Wiki.
